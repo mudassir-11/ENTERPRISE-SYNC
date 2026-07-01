@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Synchronization | Building Organizations That Consistently Fulfill Customer Needs</title>
+    <meta name="description" content="Enterprise Synchronization is a practical framework for leaders who want to build organizations that perform despite uncertainty. By Murtuza Syed.">
+    <meta name="author" content="Murtuza Syed">
+    <meta property="og:title" content="Enterprise Synchronization">
+    <meta property="og:description" content="Every organization is perfectly synchronized to produce its current results. Are these the results you intended?">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- NAVIGATION BAR                                      -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36">
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#F5C342"/>
+                            <stop offset="50%" style="stop-color:#D4A843"/>
+                            <stop offset="100%" style="stop-color:#B8860B"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 8 L20 4 L28 8 L20 12 Z" fill="url(#logoGrad)" opacity="0.6"/>
+                    <path d="M12 14 L20 10 L28 14 L20 18 Z" fill="url(#logoGrad)" opacity="0.75"/>
+                    <path d="M12 20 L20 16 L28 20 L20 24 Z" fill="url(#logoGrad)" opacity="0.9"/>
+                    <path d="M12 26 L20 22 L28 26 L20 30 Z" fill="url(#logoGrad)"/>
+                    <line x1="20" y1="30" x2="20" y2="38" stroke="url(#logoGrad)" stroke-width="2"/>
+                    <line x1="14" y1="34" x2="26" y2="34" stroke="url(#logoGrad)" stroke-width="1.5"/>
+                </svg>
+                <span class="logo-text">ENTERPRISE <strong>SYNC</strong></span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#screen-02" class="nav-link">Framework</a>
+                <a href="#screen-03" class="nav-link">Insights</a>
+                <a href="#book-section" class="nav-link">Book</a>
+                <a href="#screen-05" class="nav-link">Start Assessment</a>
+                <a href="#screen-05" class="nav-cta" id="nav-cta">Executive Briefing</a>
+            </div>
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SCREEN 01 — HERO                                    -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="screen screen-hero" id="hero">
+        <canvas id="flow-field-canvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-left">
+                
+                <h1 class="hero-headline">
+                    Every organization is<br>
+                    perfectly synchronized…<br>
+                    <span class="hero-headline-gold">to produce its current results.</span>
+                </h1>
+                <p class="hero-subtext">Are these the results you intended?</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-outline" id="btn-yes">YES</button>
+                    <button class="btn btn-gold" id="btn-no">NO</button>
+                </div>
+            </div>
+            <div class="hero-right">
+                <!-- The 3D wave has been moved to the background -->
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- 3D WAVE INTERLUDE — Flow Field Transformation       -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="screen screen-wave-interlude" id="wave-interlude">
+        <div id="wave-container"></div>
+        <div class="wave-interlude-content">
+            <div class="wave-text-overlay fade-in-element">
+                
+                <h2 class="section-headline">From Dispersed Activity<br><span class="gold-text">To Synchronized Execution</span></h2>
+                <p class="section-subtext">Watch how alignment transforms into synchronization — when every part of the enterprise moves as one.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SCREEN 02 — WHERE ARE YOU LOSING SYNC?              -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="screen screen-departments" id="screen-02">
+        <div class="screen-container">
+            <div class="dept-left fade-in-element">
+                
+                <h2 class="section-headline">Where do you think your organization is losing synchronization?</h2>
+                <p class="section-subtext">Select an area to explore what's really happening.</p>
+                <div class="dept-buttons" id="dept-buttons">
+                    <button class="dept-btn active" data-dept="strategy">Strategy</button>
+                    <button class="dept-btn" data-dept="sales">Sales</button>
+                    <button class="dept-btn" data-dept="planning">Planning</button>
+                    <button class="dept-btn" data-dept="engineering">Engineering</button>
+                    <button class="dept-btn" data-dept="operations">Operations</button>
+                    <button class="dept-btn" data-dept="supply-chain">Supply Chain</button>
+                    <button class="dept-btn" data-dept="quality">Quality</button>
+                    <button class="dept-btn" data-dept="finance">Finance</button>
+                    <button class="dept-btn" data-dept="it-data">IT & Data</button>
+                    <button class="dept-btn" data-dept="people">People</button>
+                </div>
+            </div>
+            <div class="dept-center fade-in-element">
+                <canvas id="network-map-canvas"></canvas>
+            </div>
+            <div class="dept-right fade-in-element">
+                <div class="dept-detail-card glass-card" id="dept-detail-card">
+                    <h3 class="dept-detail-title" id="dept-detail-title">STRATEGY</h3>
+                    <h4 class="dept-detail-subtitle">Common Synchronization Breakdowns</h4>
+                    <ul class="dept-detail-list" id="dept-detail-list">
+                        <li>Disconnected strategic priorities</li>
+                        <li>Goals misaligned with execution</li>
+                        <li>No feedback loop from operations</li>
+                        <li>Strategy changes without cascade</li>
+                        <li>Competing departmental agendas</li>
+                    </ul>
+                    <p class="dept-detail-footer">These issues ripple across the enterprise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SCREEN 03 — HIDDEN COST                             -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="screen screen-cost" id="screen-03">
+        <div class="screen-container">
+            <div class="cost-header fade-in-element">
+                
+                <h2 class="section-headline">The hidden cost of<br>losing synchronization</h2>
+                <p class="section-subtext">When one part is out of sync, everything pays the price.<br>Explore the impact.</p>
+            </div>
+            <div class="cost-cards">
+                <div class="cost-card glass-card fade-in-element" data-delay="0">
+                    <div class="cost-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <circle cx="24" cy="24" r="20" fill="none" stroke="#D4A843" stroke-width="1.5" opacity="0.3"/>
+                            <text x="24" y="28" text-anchor="middle" fill="#D4A843" font-size="20">$</text>
+                        </svg>
+                    </div>
+                    <span class="cost-label">REVENUE AT RISK</span>
+                    <div class="cost-value"><span class="counter" data-target="8" data-suffix="-15%">0</span></div>
+                    <span class="cost-desc">of annual revenue</span>
+                </div>
+                <div class="cost-card glass-card fade-in-element" data-delay="100">
+                    <div class="cost-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <circle cx="24" cy="24" r="20" fill="none" stroke="#4ECDC4" stroke-width="1.5" opacity="0.3"/>
+                            <text x="24" y="28" text-anchor="middle" fill="#4ECDC4" font-size="16">⏱</text>
+                        </svg>
+                    </div>
+                    <span class="cost-label">LEAD TIME INCREASE</span>
+                    <div class="cost-value"><span class="counter" data-target="20" data-suffix="-50%">0</span></div>
+                    <span class="cost-desc">longer than necessary</span>
+                </div>
+                <div class="cost-card glass-card fade-in-element" data-delay="200">
+                    <div class="cost-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <circle cx="24" cy="24" r="20" fill="none" stroke="#FF6B6B" stroke-width="1.5" opacity="0.3"/>
+                            <text x="24" y="28" text-anchor="middle" fill="#FF6B6B" font-size="16">📊</text>
+                        </svg>
+                    </div>
+                    <span class="cost-label">OPERATIONAL COST</span>
+                    <div class="cost-value"><span class="counter" data-target="15" data-suffix="-30%">0</span></div>
+                    <span class="cost-desc">drain on profitability</span>
+                </div>
+                <div class="cost-card glass-card fade-in-element" data-delay="300">
+                    <div class="cost-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <circle cx="24" cy="24" r="20" fill="none" stroke="#A78BFA" stroke-width="1.5" opacity="0.3"/>
+                            <text x="24" y="28" text-anchor="middle" fill="#A78BFA" font-size="16">👥</text>
+                        </svg>
+                    </div>
+                    <span class="cost-label">EMPLOYEE IMPACT</span>
+                    <div class="cost-value"><span class="counter" data-target="2" data-suffix="-3x">0</span></div>
+                    <span class="cost-desc">more stress, less engagement</span>
+                </div>
+                <div class="cost-card glass-card fade-in-element" data-delay="400">
+                    <div class="cost-icon">
+                        <svg viewBox="0 0 48 48" width="48" height="48">
+                            <circle cx="24" cy="24" r="20" fill="none" stroke="#F59E0B" stroke-width="1.5" opacity="0.3"/>
+                            <text x="24" y="28" text-anchor="middle" fill="#F59E0B" font-size="16">🤝</text>
+                        </svg>
+                    </div>
+                    <span class="cost-label">CUSTOMER IMPACT</span>
+                    <div class="cost-value cost-value-text">Lower</div>
+                    <span class="cost-desc">trust and loyalty</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SCREEN 04 — SYNCHRONIZATION CHANGES EVERYTHING      -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="screen screen-transform" id="screen-04">
+        <div class="screen-container">
+            <div class="transform-grid">
+                <div class="transform-left fade-in-element">
+                    
+                    <h2 class="section-headline">Synchronization changes<br>everything.</h2>
+                    <p class="section-subtext">When every part works together, the enterprise becomes greater than the sum of its parts.</p>
+                </div>
+                <div class="transform-center fade-in-element">
+                    <canvas id="sync-network-canvas"></canvas>
+                </div>
+                <div class="transform-right fade-in-element">
+                    <ul class="benefits-list">
+                        <li class="benefit-item">
+                            <span class="benefit-check">✦</span>
+                            <span>Predictable performance</span>
+                        </li>
+                        <li class="benefit-item">
+                            <span class="benefit-check">✦</span>
+                            <span>Shorter lead times</span>
+                        </li>
+                        <li class="benefit-item">
+                            <span class="benefit-check">✦</span>
+                            <span>Lower costs</span>
+                        </li>
+                        <li class="benefit-item">
+                            <span class="benefit-check">✦</span>
+                            <span>Happier teams</span>
+                        </li>
+                        <li class="benefit-item">
+                            <span class="benefit-check">✦</span>
+                            <span>Stronger customer trust</span>
+                        </li>
+                        <li class="benefit-item">
+                            <span class="benefit-check">✦</span>
+                            <span>Sustainable growth</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- BOOK SECTION                                        -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="screen screen-book" id="book-section">
+        <div class="screen-container">
+            <div class="book-grid">
+                <div class="book-visual fade-in-element">
+                    <div class="book-3d-wrapper">
+                        <div class="book-3d">
+                            <div class="book-cover">
+                                <div class="book-cover-content">
+                                    <span class="book-cover-title">ENTERPRISE<br>SYNCHRONIZATION</span>
+                                    <div class="book-cover-divider"></div>
+                                    <span class="book-cover-subtitle">BUILDING ORGANIZATIONS THAT<br>CONSISTENTLY FULFILL<br>CUSTOMER NEEDS</span>
+                                    <span class="book-cover-author">MURTUZA SYED</span>
+                                </div>
+                            </div>
+                            <div class="book-spine"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="book-info fade-in-element">
+                    
+                    <h2 class="section-headline">A framework for leaders<br>who demand results.</h2>
+                    <div class="book-principles">
+                        <div class="book-principle">
+                            <span class="principle-icon">◈</span>
+                            <div>
+                                <strong class="gold-text">Alignment is not synchronization.</strong>
+                                <p>Aligned organizations still miss promises. Synchronized enterprises consistently fulfill them.</p>
+                            </div>
+                        </div>
+                        <div class="book-principle">
+                            <span class="principle-icon">◈</span>
+                            <div>
+                                <strong class="gold-text">Work creates value. Waiting creates lead time.</strong>
+                                <p>The greatest performance improvement opportunity is eliminating unnecessary waiting.</p>
+                            </div>
+                        </div>
+                        <div class="book-principle">
+                            <span class="principle-icon">◈</span>
+                            <div>
+                                <strong class="gold-text">Great enterprises function as rectifiers.</strong>
+                                <p>They convert uncertain inputs — customers, markets, suppliers, resources — into consistent outputs: needs fulfilled, promises kept, trust earned.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-gold btn-book">Get the Book →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SCREEN 05 — START ASSESSMENT CTA                    -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="screen screen-cta" id="screen-05">
+        <div class="screen-container">
+            <div class="cta-content fade-in-element">
+                
+                <h2 class="section-headline cta-headline">Find out what your organization<br>is synchronized to produce.</h2>
+                <p class="section-subtext">Take the Executive Synchronization Assessment.<br>Get your personalized Enterprise Synchronization Map.</p>
+            </div>
+            <div class="cta-steps">
+                <div class="cta-step glass-card fade-in-element" data-delay="0">
+                    <div class="cta-step-icon">
+                        <svg viewBox="0 0 56 56" width="56" height="56">
+                            <circle cx="28" cy="28" r="26" fill="none" stroke="#D4A843" stroke-width="1" opacity="0.4"/>
+                            <text x="28" y="32" text-anchor="middle" fill="#D4A843" font-size="18" font-family="Playfair Display">10</text>
+                        </svg>
+                    </div>
+                    <h4 class="cta-step-title">10 MINUTES</h4>
+                    <p class="cta-step-desc">Answer key questions about your organization</p>
+                </div>
+                <div class="cta-step-arrow">→</div>
+                <div class="cta-step glass-card fade-in-element" data-delay="150">
+                    <div class="cta-step-icon">
+                        <svg viewBox="0 0 56 56" width="56" height="56">
+                            <circle cx="28" cy="28" r="26" fill="none" stroke="#D4A843" stroke-width="1" opacity="0.4"/>
+                            <path d="M18 38 L28 18 L38 38 Z" fill="none" stroke="#D4A843" stroke-width="1.5"/>
+                            <circle cx="28" cy="28" r="4" fill="#D4A843" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <h4 class="cta-step-title">YOUR SYNCHRONIZATION MAP</h4>
+                    <p class="cta-step-desc">Instantly see where you are in sync — and out of sync</p>
+                </div>
+                <div class="cta-step-arrow">→</div>
+                <div class="cta-step glass-card fade-in-element" data-delay="300">
+                    <div class="cta-step-icon">
+                        <svg viewBox="0 0 56 56" width="56" height="56">
+                            <circle cx="28" cy="28" r="26" fill="none" stroke="#D4A843" stroke-width="1" opacity="0.4"/>
+                            <rect x="20" y="18" width="16" height="20" rx="2" fill="none" stroke="#D4A843" stroke-width="1.5"/>
+                            <line x1="24" y1="24" x2="32" y2="24" stroke="#D4A843" stroke-width="1" opacity="0.5"/>
+                            <line x1="24" y1="28" x2="32" y2="28" stroke="#D4A843" stroke-width="1" opacity="0.5"/>
+                            <line x1="24" y1="32" x2="30" y2="32" stroke="#D4A843" stroke-width="1" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <h4 class="cta-step-title">EXECUTIVE REPORT</h4>
+                    <p class="cta-step-desc">Receive a personalized report with insights and priorities</p>
+                </div>
+            </div>
+            <div class="cta-action fade-in-element">
+                <a href="#" class="btn btn-cta" id="btn-start-assessment">
+                    <span>START ASSESSMENT</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <p class="cta-disclaimer">No commitment. Just clarity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- FOOTER                                              -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <footer class="site-footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo footer-logo">
+                        <svg class="logo-mark" viewBox="0 0 40 40" width="32" height="32">
+                            <path d="M12 8 L20 4 L28 8 L20 12 Z" fill="url(#logoGrad)" opacity="0.6"/>
+                            <path d="M12 14 L20 10 L28 14 L20 18 Z" fill="url(#logoGrad)" opacity="0.75"/>
+                            <path d="M12 20 L20 16 L28 20 L20 24 Z" fill="url(#logoGrad)" opacity="0.9"/>
+                            <path d="M12 26 L20 22 L28 26 L20 30 Z" fill="url(#logoGrad)"/>
+                        </svg>
+                        <span class="logo-text">ENTERPRISE<br><strong>SYNCHRONIZATION</strong></span>
+                    </a>
+                    <p class="footer-tagline">Building Organizations That<br>Consistently Fulfill Customer Needs</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h5>Framework</h5>
+                        <a href="#screen-02">Synchronization Map</a>
+                        <a href="#screen-03">Hidden Costs</a>
+                        <a href="#screen-04">Transformation</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>Resources</h5>
+                        <a href="#book-section">The Book</a>
+                        <a href="#">Insights</a>
+                        <a href="#">Case Studies</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>Connect</h5>
+                        <a href="#screen-05">Start Assessment</a>
+                        <a href="#">Executive Briefing</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2025 Enterprise Synchronization. All rights reserved.</span>
+                <span>By Murtuza Syed</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+    <script src="wave.js"></script>
+</body>
+</html>
